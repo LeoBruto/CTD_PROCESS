@@ -1,0 +1,12 @@
+PROCESSAMENTO CTD:
+- Baixar as rotinas da versão embarcada que são: config_ctd.py e process_ctd_embarcado.py
+- Instalar o VS Code, Seabird SBE DataProcessing, Google Earth
+- Rodar a rotina "config_ctd.py" que irá criar a estrutura de pasta e pré configurações necessárias para o processamento.
+- A pasta criada será "CTD_PROCESS" na Área de trabalho.
+- Seguir as instruções da rotina.
+- BatchFile - a sequência do processamento sugerida está no arquivo "sequencia_ctd_process.txt"
+- Copiar os dados para a pasta "DADOS"
+- Atenção no formato do nome do arquivo. Inserir o prefixo do arquivo. Ex: OP42_001.hex digitar OP42. 
+- O arquivo de configuração do CTD é um formato da SEABIRD e está junto com os dados da estação.
+- OBS: O conjunto de dados brutos de CTD é formado por dois até cindo arquivos. Em geral com as terminações .con ou .xmlcon; .hex; .bl ou .blt; .mrk; .hdr
+- Antes de iniciar o processamento, é preciso abrir o SBE DataProcessing e ajustar o PSA do DatCNV e salvar o PSA.
